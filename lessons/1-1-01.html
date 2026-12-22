@@ -80,7 +80,7 @@
 </section>
 
 <script>
-  // 움직이는 자료: 재생·멈춤·처음으로. 다른 슬라이드로 넘어가면 저절로 멈춰요.
+  // 움직이는 자료: 엔진이 section._anim으로 수업 중에 교사 화면과 맞춰요. 다른 슬라이드로 넘어가면 저절로 멈춰요.
   (() => {
     const slide = document.querySelector('[data-id="s03"]');
     const parts = [[slide.querySelector('#penA'), '430 40', 1], [slide.querySelector('#penB'), '990 40', 1.265]];
@@ -92,13 +92,16 @@
     };
     const tick = (now) => { t += (now - last) / 1000; last = now; draw(); frame = requestAnimationFrame(tick); };
     const pause = () => { cancelAnimationFrame(frame); frame = 0; };
-    const act = {
+    const act = slide._anim = {
+      enter() {},
+      leave: pause,
       play() { if (!frame) { last = performance.now(); frame = requestAnimationFrame(tick); } },
       pause,
       reset() { pause(); t = 0; draw(); },
+      getState: () => ({ playing: !!frame, t }),
+      setState(s) { pause(); t = s.t; draw(); if (s.playing) act.play(); },
     };
-    slide.addEventListener('click', (e) => act[e.target.dataset.do]?.());
-    slide.addEventListener('slide:leave', pause);
+    slide.addEventListener('click', (e) => { const name = e.target.dataset.do; if (name) act[name](); });
     draw();
   })();
 </script>
