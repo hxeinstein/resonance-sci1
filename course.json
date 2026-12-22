@@ -1,0 +1,40 @@
+{
+  "id": "sci1",
+  "title": "공명 · 통합과학1",
+  "textbook": "미래엔",
+  "units": [
+    {
+      "title": "Ⅰ. 과학의 기초",
+      "lessons": [
+        { "id": "1-1-01", "title": "시간과 공간", "pages": "14~17", "ready": true },
+        { "id": "1-1-02", "title": "기본량과 단위", "pages": "18~21", "ready": false },
+        { "id": "1-2-01", "title": "측정과 측정 표준", "pages": "28~31", "ready": false },
+        { "id": "1-2-02", "title": "신호와 정보", "pages": "32~35", "ready": false }
+      ]
+    },
+    {
+      "title": "Ⅱ. 물질과 규칙성",
+      "lessons": [
+        { "id": "2-1-01", "title": "우주 초기에 생성된 원소", "pages": "48~53", "ready": false },
+        { "id": "2-1-02", "title": "별의 진화와 원소의 생성", "pages": "54~59", "ready": false },
+        { "id": "2-1-03", "title": "원소의 주기성과 결합", "pages": "60~67", "ready": false },
+        { "id": "2-1-04", "title": "이온 결합과 공유 결합", "pages": "68~73", "ready": false },
+        { "id": "2-2-01", "title": "지각과 생명체를 구성하는 물질", "pages": "80~87", "ready": false },
+        { "id": "2-2-02", "title": "물질의 전기적 성질", "pages": "88~91", "ready": false }
+      ]
+    },
+    {
+      "title": "Ⅲ. 시스템과 상호작용",
+      "lessons": [
+        { "id": "3-1-01", "title": "지구시스템의 구성과 상호작용", "pages": "104~111", "ready": false },
+        { "id": "3-1-02", "title": "지권의 변화와 판 구조론", "pages": "112~118", "ready": false },
+        { "id": "3-2-01", "title": "중력의 작용", "pages": "124~131", "ready": false },
+        { "id": "3-2-02", "title": "역학 시스템과 안전", "pages": "132~138", "ready": false },
+        { "id": "3-3-01", "title": "생명 시스템에서의 화학 반응", "pages": "144~149", "ready": false },
+        { "id": "3-3-02", "title": "세포막을 통한 물질 출입", "pages": "150~153", "ready": false },
+        { "id": "3-3-03", "title": "세포 내 정보의 흐름", "pages": "154~158", "ready": false }
+      ]
+    }
+  ],
+  "handouts": []
+}
