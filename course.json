@@ -6,8 +6,9 @@
     {
       "title": "Ⅰ. 과학의 기초",
       "lessons": [
-        { "id": "1-1-01", "title": "시간과 공간", "topic": "자연을 시간과 공간의 규모로 나누어 보기", "pages": "14~17", "ready": true },
+        { "id": "1-1-01", "title": "시간과 공간", "topic": "자연을 시간과 공간의 규모로 나누어 보기", "pages": "14~17", "ready": false },
         { "id": "1-1-02", "title": "기본량과 단위", "pages": "18~21", "ready": false },
+        { "id": "1-1-esc", "kind": "escape", "title": "1-1 중단원 방탈출", "pages": "14~25", "ready": false },
         { "id": "1-2-01", "title": "측정과 측정 표준", "pages": "28~31", "ready": false },
         { "id": "1-2-02", "title": "신호와 정보", "pages": "32~35", "ready": false }
       ]
