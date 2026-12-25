@@ -1,9 +1,10 @@
 {
   "id": "sci1",
-  "title": "HI-Science · 통합과학1",
+  "title": "HI-Science · 통합과학",
   "textbook": "미래엔",
   "units": [
     {
+      "book": "통합과학1",
       "title": "Ⅰ. 과학의 기초",
       "lessons": [
         { "id": "1-1-01", "title": "시간과 공간", "topic": "자연을 시간과 공간의 규모로 나누어 보기", "pages": "14~17", "ready": false },
@@ -15,6 +16,7 @@
       ]
     },
     {
+      "book": "통합과학1",
       "title": "Ⅱ. 물질과 규칙성",
       "lessons": [
         { "id": "2-1-01", "title": "우주 초기에 생성된 원소", "pages": "48~53", "ready": false },
@@ -28,6 +30,7 @@
       ]
     },
     {
+      "book": "통합과학1",
       "title": "Ⅲ. 시스템과 상호작용",
       "lessons": [
         { "id": "3-1-01", "title": "지구시스템의 구성과 상호작용", "pages": "104~111", "ready": false },
@@ -40,6 +43,46 @@
         { "id": "3-3-02", "title": "세포막을 통한 물질 출입", "pages": "150~153", "ready": false },
         { "id": "3-3-03", "title": "세포 내 정보의 흐름", "pages": "154~158", "ready": false },
         { "id": "3-3-esc", "kind": "escape", "title": "3-3 중단원 방탈출", "pages": "144~163", "ready": false }
+      ]
+    },
+    {
+      "book": "통합과학2",
+      "title": "Ⅰ. 변화와 다양성",
+      "lessons": [
+        { "id": "s2-1-1-01", "no": "1-1-01", "title": "지질 시대의 환경과 생물 변화", "pages": "14~19", "ready": false },
+        { "id": "s2-1-1-02", "no": "1-1-02", "title": "생물의 진화", "pages": "20~25", "ready": false },
+        { "id": "s2-1-1-03", "no": "1-1-03", "title": "생물다양성과 보전", "pages": "26~31", "ready": false },
+        { "id": "s2-1-1-esc", "no": "1-1-esc", "kind": "escape", "title": "1-1 중단원 방탈출", "pages": "14~35", "ready": false },
+        { "id": "s2-1-2-01", "no": "1-2-01", "title": "산화와 환원", "pages": "38~45", "ready": false },
+        { "id": "s2-1-2-02", "no": "1-2-02", "title": "산과 염기", "pages": "46~53", "ready": false },
+        { "id": "s2-1-2-03", "no": "1-2-03", "title": "에너지의 흡수와 방출", "pages": "54~59", "ready": false },
+        { "id": "s2-1-2-esc", "no": "1-2-esc", "kind": "escape", "title": "1-2 중단원 방탈출", "pages": "38~65", "ready": false }
+      ]
+    },
+    {
+      "book": "통합과학2",
+      "title": "Ⅱ. 환경과 에너지",
+      "lessons": [
+        { "id": "s2-2-1-01", "no": "2-1-01", "title": "생물과 환경", "pages": "72~75", "ready": false },
+        { "id": "s2-2-1-02", "no": "2-1-02", "title": "생태계평형", "pages": "76~81", "ready": false },
+        { "id": "s2-2-1-03", "no": "2-1-03", "title": "지구 환경의 변화", "pages": "82~91", "ready": false },
+        { "id": "s2-2-1-esc", "no": "2-1-esc", "kind": "escape", "title": "2-1 중단원 방탈출", "pages": "72~94", "ready": false },
+        { "id": "s2-2-2-01", "no": "2-2-01", "title": "태양 에너지의 생성과 전환", "pages": "98~101", "ready": false },
+        { "id": "s2-2-2-02", "no": "2-2-02", "title": "전기 에너지의 생산", "pages": "102~109", "ready": false },
+        { "id": "s2-2-2-03", "no": "2-2-03", "title": "에너지 효율과 지구 환경", "pages": "110~117", "ready": false },
+        { "id": "s2-2-2-esc", "no": "2-2-esc", "kind": "escape", "title": "2-2 중단원 방탈출", "pages": "98~123", "ready": false }
+      ]
+    },
+    {
+      "book": "통합과학2",
+      "title": "Ⅲ. 과학과 미래 사회",
+      "lessons": [
+        { "id": "s2-3-1-01", "no": "3-1-01", "title": "과학의 유용성과 필요성", "pages": "130~133", "ready": false },
+        { "id": "s2-3-1-02", "no": "3-1-02", "title": "빅데이터의 활용", "pages": "134~137", "ready": false },
+        { "id": "s2-3-1-esc", "no": "3-1-esc", "kind": "escape", "title": "3-1 중단원 방탈출", "pages": "130~139", "ready": false },
+        { "id": "s2-3-2-01", "no": "3-2-01", "title": "과학기술의 발전과 한계", "pages": "144~149", "ready": false },
+        { "id": "s2-3-2-02", "no": "3-2-02", "title": "과학 관련 사회적 쟁점과 과학 윤리", "pages": "150~153", "ready": false },
+        { "id": "s2-3-2-esc", "no": "3-2-esc", "kind": "escape", "title": "3-2 중단원 방탈출", "pages": "144~159", "ready": false }
       ]
     }
   ],
